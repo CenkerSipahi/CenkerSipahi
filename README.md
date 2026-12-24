@@ -1,9 +1,9 @@
 # Hi, I'm Cenker 👋
 
-🎓 **Computer Engineering Student** at İstanbul Nişantaşı University (2022–2027)  
-💻 Focused on **Software Development, Artificial Intelligence (Computer Vision) & Web Technologies**  
-🛠️ Providing **Freelance IT Consultancy** — outsourced IT support, system & network administration, and web design for SMEs  
-🔍 Open to **Software Engineering & AI Internships / Junior Roles**
+**Computer Engineering Student** @ İstanbul Nişantaşı University (2022–2027)  
+Focused on **Software Development, Artificial Intelligence (Computer Vision) & Web Technologies**  
+Providing **Freelance IT Consultancy** — outsourced IT support, system & network administration, and web design for SMEs  
+Open to **Software Engineering & AI Internships / Junior Roles**
 
 ---
 
