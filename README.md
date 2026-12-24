@@ -55,10 +55,10 @@ Offline-capable panoramic dental X-ray analysis system built with YOLOv8, achiev
 
 # Merhaba, ben Cenker 👋
 
-🎓 **İstanbul Nişantaşı Üniversitesi** — Bilgisayar Mühendisliği (2022–2027)  
-💻 **Yazılım geliştirme, yapay zeka (bilgisayarlı görü) ve web teknolojileri** üzerine çalışıyorum  
-🛠️ Kurumsal firmalara **bağımsız IT danışmanlığı** (sistem & ağ yönetimi, teknik destek ve web tasarım) hizmeti veriyorum  
-🔍 **Yazılım & Yapay Zeka** alanında staj ve junior pozisyonlara açığım
+**İstanbul Nişantaşı Üniversitesi** — Bilgisayar Mühendisliği (2022–2027)  
+**Yazılım geliştirme, yapay zeka (bilgisayarlı görü) ve web teknolojileri** üzerine çalışıyorum  
+Kurumsal firmalara **bağımsız IT danışmanlığı** (sistem & ağ yönetimi, teknik destek ve web tasarım) hizmeti veriyorum  
+**Yazılım & Yapay Zeka** alanında staj ve junior pozisyonlara açığım
 
 ---
 
